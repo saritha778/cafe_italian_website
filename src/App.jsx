@@ -16,7 +16,6 @@ const App = () => {
   return (
     <div className="body">
       <Header />
-
       <MenuSection />
       <Experience />
       <Highlights />

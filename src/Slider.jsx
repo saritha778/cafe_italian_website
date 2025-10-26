@@ -41,14 +41,12 @@ export default function Specials() {
       </header>
 
       <div className="carousel-wrapper">
-        {/* left faded plate */}
         <img
           src={items[(index - 1 + items.length) % items.length].img}
           alt="left plate"
           className="side-plate left"
         />
 
-        {/* center card */}
         <div className="card-arch">
           <div className="card-image-wrap">
             <img
@@ -86,7 +84,6 @@ export default function Specials() {
           </div>
         </div>
 
-        {/* right faded plate */}
         <img
           src={items[(index + 1) % items.length].img}
           alt="right plate"
@@ -96,11 +93,3 @@ export default function Specials() {
     </section>
   );
 }
-
-/*
-  Notes:
-  - Placeholders: add placeholder images to public/images/placeholder-plate-1.jpg etc.
-  - This component imports 5 separate css files found at src/styles/*.css
-*/
-
-/* File: src/styles/layout.css */

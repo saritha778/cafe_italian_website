@@ -11,17 +11,13 @@ import ViewButton from "./ViewButton";
 const Header = () => {
   return (
     <header className="hero">
-      {/* Background video */}
       <video className="hero-video" autoPlay loop muted playsInline>
         <source src={cafeVideo} type="video/mp4" />
       </video>
 
-      {/* Dark overlay */}
       <div className="overlay"></div>
 
-      {/* Fixed Top Section */}
       <div className="header-top">
-        {/* Topbar */}
         <div className="topbar">
           <div className="topbar-left">
             <span>
@@ -44,7 +40,6 @@ const Header = () => {
           </div>
         </div>
 
-        {/* Navbar */}
         <nav className="navbar">
           <ul className="nav-links">
             <li>Home</li>
@@ -57,7 +52,6 @@ const Header = () => {
         </nav>
       </div>
 
-      {/* Hero Text */}
       <div className="hero-content">
         <h1>
           Welcome To <br /> Cafe Italia

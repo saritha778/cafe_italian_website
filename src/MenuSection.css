@@ -30,7 +30,6 @@
   color: #fff8dc;
 }
 
-/* Menu cards container */
 .menu-container {
   display: flex;
   justify-content: center;
@@ -48,7 +47,7 @@
   font-size: 10px;
   color: #ccad64;
 }
-/* Each card */
+
 .menu-card {
   position: relative;
   width: 300px;
@@ -80,7 +79,6 @@
   filter: brightness(60%);
 }
 
-/* Overlay content */
 .menu-overlay {
   position: absolute;
   bottom: 30px;
@@ -100,12 +98,10 @@
   color: #f1c40f;
 }
 
-/* Bottom button */
 .menu-button {
   margin-top: 60px;
 }
 
-/* Responsive design */
 @media (max-width: 900px) {
   .menu-cards {
     flex-direction: column;
