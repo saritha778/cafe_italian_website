@@ -1,0 +1,38 @@
+.contact-bg {
+  padding: 50px 0;
+  background-image: url(./assets/Images/Pattern.png);
+  width: screen;
+  /* height: 700px; */
+  color: white;
+  text-align: center;
+  font-family: Inter;
+}
+.contact-content {
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+}
+.contact-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* text-align: center; */
+  background-color: black;
+  padding: 10px 5px;
+}
+.contact-content p {
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 16px;
+  color: #fbead2;
+  letter-spacing: 11%;
+}
+.contact-contents {
+  max-width: 150px;
+  font-size: 10px;
+  text-align: center;
+  letter-spacing: 1px;
+  line-height: 150%;
+  color: #848484;
+}

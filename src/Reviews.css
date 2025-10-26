@@ -1,0 +1,67 @@
+.review-bg {
+  padding: 50px 0;
+
+  width: screen;
+  /* height: 700px; */
+  color: white;
+  /* text-align: center; */
+  font-family: Inter;
+}
+.review-content {
+  display: flex;
+  justify-content: center;
+  padding: 0 20px;
+  /* gap: 15px; */
+  /* background-color: #fbead2; */
+}
+.center {
+  text-align: center;
+}
+.review-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  /* align-items: flex-start; */
+  /* text-align: center; */
+  background-color: black;
+  padding: 10px 5px;
+}
+.profile h1 {
+  font-size: 20px;
+}
+.review-content span {
+  font-weight: 600;
+  font-size: 10px;
+  color: #fbead2;
+  letter-spacing: 11%;
+  margin-top: -10px;
+}
+.review-contents {
+  /* max-width: 300px; */
+  font-size: 10px;
+  letter-spacing: 1px;
+  line-height: 150%;
+  color: #848484;
+}
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.profile-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.profile img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.icons-color {
+  color: #ccad64;
+  padding: 5px;
+}
+.mt {
+  margin-top: 20px;
+}

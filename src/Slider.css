@@ -1,0 +1,196 @@
+:root {
+  --bg: #060606;
+  --gold-1: #c7a359;
+  --gold-2: #e6c992;
+  --cream: #efe7d9;
+}
+
+.specials-root {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--cream);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px 120px;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.carousel-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 980px;
+  margin: 60px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.side-plate {
+  position: absolute;
+  width: 180px;
+  height: 120px;
+  object-fit: cover;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.18;
+  filter: grayscale(30%);
+}
+.side-plate.left {
+  left: 60px;
+}
+.side-plate.right {
+  right: 60px;
+}
+
+/* File: src/styles/header.css */
+.specials-header {
+  text-align: center;
+  margin-top: 20px;
+}
+.specials-header .small {
+  letter-spacing: 3px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.45);
+  margin-bottom: 12px;
+}
+.headline {
+  font-weight: 700;
+  margin: 0;
+  font-size: 72px;
+  line-height: 0.9;
+}
+.headline .light {
+  color: var(--cream);
+  font-style: italic;
+}
+.headline .gold {
+  background: linear-gradient(90deg, var(--gold-2), var(--gold-1));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 800;
+}
+
+/* File: src/styles/card.css */
+.card-arch {
+  width: 420px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(0, 0, 0, 0.15)
+  );
+  border-radius: 210px 210px 30px 30px;
+  padding: 48px 28px 36px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.card-image-wrap {
+  width: 260px;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 8px;
+  position: relative;
+}
+
+.plate-img {
+  width: 240px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.6);
+}
+
+.card-content {
+  margin-top: 26px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dish-title {
+  margin: 0 0 18px 0;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--cream);
+}
+
+/* File: src/styles/buttons.css */
+.nav-buttons {
+  display: flex;
+  gap: 18px;
+}
+.circle-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid rgba(199, 163, 89, 0.6);
+  background: transparent;
+  color: var(--gold-2);
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.circle-btn:active {
+  transform: scale(0.97);
+}
+
+/* File: src/styles/badge.css */
+.price-badge {
+  position: absolute;
+  right: 10px;
+  top: -18px;
+  width: 84px;
+  height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  /* scalloped badge using inline SVG as background via data URI */
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'><defs><linearGradient id='g' x1='0' x2='1'><stop offset='0' stop-color='%23f6d59a'/><stop offset='1' stop-color='%23e6c992'/></linearGradient></defs><circle cx='42' cy='42' r='30' fill='url(%23g)' stroke='%23c9a25c' stroke-width='3'/><g transform='translate(0,0)' font-family='Poppins, sans-serif' font-weight='700' font-size='16' text-anchor='middle' fill='%23000000'><text x='42' y='46'>€30</text></g></svg>");
+  background-size: cover;
+  border-radius: 50%;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+}
+
+.price-badge span {
+  display: none;
+}
+
+/* Responsive tweaks */
+@media (max-width: 900px) {
+  .headline {
+    font-size: 48px;
+  }
+  .card-arch {
+    width: 360px;
+  }
+  .side-plate {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .headline {
+    font-size: 36px;
+  }
+  .card-arch {
+    width: 320px;
+    padding: 32px 18px 28px;
+  }
+  .plate-img {
+    width: 200px;
+    height: 140px;
+  }
+}

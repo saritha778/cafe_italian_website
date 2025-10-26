@@ -1,0 +1,43 @@
+.experience-section {
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+.experience-container {
+  display: flex;
+  flex-direction: column;
+}
+.img {
+  height: 200px;
+  width: 60vw;
+  object-fit: fill;
+}
+.experience-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-items: flex-start;
+}
+.content-card {
+  display: flex;
+  flex-direction: column;
+}
+.content-subtitle {
+  position: absolute;
+  bottom: 50px;
+  left: 15px;
+  max-width: 400px;
+  font-size: 10px;
+  line-height: 150%;
+  letter-spacing: 3%;
+}
+.content-title {
+  position: absolute;
+  top: 20px;
+  left: 15px;
+  font-size: 40px;
+}

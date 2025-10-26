@@ -1,0 +1,17 @@
+.subtitle {
+  font-size: 7px;
+  text-transform: uppercase;
+  font-family: Inter;
+  letter-spacing: 11%;
+  font-weight: 600;
+  line-height: 80%;
+  color: #fbead2;
+}
+.title {
+  font-size: 4rem;
+  font-family: Montserrat;
+  color: #fff4e3;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -2%;
+}

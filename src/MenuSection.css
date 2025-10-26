@@ -1,0 +1,123 @@
+.menu-section {
+  background: #000;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.menu-titles {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 5px;
+}
+.menu-subtitle {
+  color: #b4b4b4;
+  letter-spacing: 2px;
+  font-size: 0.5rem;
+  text-transform: uppercase;
+}
+
+.menu-title {
+  font-size: 2rem;
+  font-weight: 700;
+  font-style: italic;
+  color: #fff8dc;
+}
+
+/* Menu cards container */
+.menu-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+.menu-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.view-menu-btn {
+  font-size: 10px;
+  color: #ccad64;
+}
+/* Each card */
+.menu-card {
+  position: relative;
+  width: 300px;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+.display-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+}
+.menu-card:hover {
+  transform: scale(1.05);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(80%);
+  transition: 0.3s;
+}
+
+.menu-card:hover img {
+  filter: brightness(60%);
+}
+
+/* Overlay content */
+.menu-overlay {
+  position: absolute;
+  bottom: 30px;
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  background-color: #00000055;
+}
+
+.menu-overlay h3 {
+  font-size: 1.3rem;
+  margin-bottom: 5px;
+}
+
+.menu-overlay p {
+  font-size: 0.9rem;
+  color: #f1c40f;
+}
+
+/* Bottom button */
+.menu-button {
+  margin-top: 60px;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+  .menu-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-card {
+    width: 90%;
+    max-width: 400px;
+  }
+
+  .menu-title {
+    font-size: 2.2rem;
+  }
+}
